@@ -1,6 +1,6 @@
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 13:52:43
-boot_id: e1fe3bed89384b5d8d37bb2c17d2ab60
+timestamp: 2026-11-30 20:21:28
+boot_id: 8bb437ba3c7a44fcbcc0a9628e4dfb89
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -64,7 +64,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -88,8 +88,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 13:58:36
-boot_id: 65fcf1c8f7ec44ca9b016630106681cc
+timestamp: 2026-11-30 20:23:41
+boot_id: c255261b02034468a2b4f3f81667bc12
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -153,7 +153,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -177,8 +177,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 14:03:43
-boot_id: 3932191ef74a4ba38d1d556b8121ad9b
+timestamp: 2026-11-30 20:26:32
+boot_id: d594457e29074d5f808cd8a5a0b7e22c
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -242,7 +242,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -266,8 +266,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 14:15:15
-boot_id: 4b872b3dcdc4468fbeb1bf7fd77846a9
+timestamp: 2026-11-30 20:29:20
+boot_id: 86911e8df10f46f69145e6b104c402c4
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -331,7 +331,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -355,8 +355,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 14:18:16
-boot_id: 213a9e85ea8942b8937c4f5e53797f12
+timestamp: 2026-11-30 20:32:06
+boot_id: 3df1c1c217c24f9790bb6fe620f4cb0c
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -420,7 +420,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -444,8 +444,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 14:20:33
-boot_id: 61876393abb3455f852bd0f7a9b43ae1
+timestamp: 2026-11-30 20:34:48
+boot_id: dc7861bb0dff4ff58a7f8271a6d1e961
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -509,7 +509,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -533,8 +533,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-27 14:22:54
-boot_id: 2c8eef1f7b2049cfa6abb79fa3e5d8e8
+timestamp: 2026-11-30 20:37:37
+boot_id: daec9c52af5f4eccb0bed0d3d1f0e25e
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -598,7 +598,7 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 12:42 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
@@ -622,8 +622,8 @@ kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
 cfi_jt symbols: 0
 ffffffff82158e80 D __start___jump_table
 ================ ReSuSFS kernel recon (v26.11.38) ================
-timestamp: 2026-11-28 11:32:03
-boot_id: c28a665fda6444d3b2a5838126edae69
+timestamp: 2026-11-30 20:50:37
+boot_id: d48e8a7f22a24fb7acc6941b5d06a1fb
 
 --- /proc/version (compiler + build string) ---
 Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
@@ -687,7 +687,808 @@ Commands:
   boot-restore    Restore boot or init_boot images patched by KernelSU
 --- KernelSU variant hints ---
 /data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
-/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-27 14:25 /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 21:18:49
+boot_id: 826487cf8770440d926e122f0a61ccb9
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 21:37:34
+boot_id: 726a91ba7ba04187b3a1d9c2b7bdf37e
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 21:44:57
+boot_id: b6f72af6961643659e40b52a2e445da3
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 21:48:05
+boot_id: 8f6594147cb04989b063505fcc2c1f22
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 21:51:12
+boot_id: e7eb78fcf0c647f48541ee95899b8392
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 21:54:03
+boot_id: 36fc8ea70cf74b2c822aec98d412b0df
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 22:00:03
+boot_id: 716b0dd71efb453ba9bc463384b4f3b4
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 22:04:58
+boot_id: a6e36390c29d45debc50dbe149251aaf
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
+--- BTF (struct layout ground truth, if present) ---
+--- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
+/proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
+--- /proc/modules (first 15) ---
+fastpipe_x64 45056 - - Live 0x0000000000000000 (O)
+vboxsf 81920 - - Live 0x0000000000000000 (O)
+vboxguest 380928 - - Live 0x0000000000000000 (O)
+===================================================================
+--- kallsyms: 101248 lines total, snapshot bounded to 8MB ---
+--- kallsyms table symbols (the kr_seed values) ---
+--- layout-distinguishing symbols ---
+kallsyms 'current_task': 000000000001bc40 A current_task
+kallsyms 'fixed_percpu_data': 0000000000000000 A fixed_percpu_data
+kallsyms '__per_cpu_start': 0000000000000000 A __per_cpu_start
+kallsyms '_stext': ffffffff81000000 T _stext
+kallsyms '_etext': ffffffff81c01dd9 T _etext
+kallsyms 'kallsyms_lookup_name': ffffffff810fd360 t kallsyms_lookup_name
+kallsyms 'kallsyms_lookup': ffffffff810fd840 t kallsyms_lookup
+kallsyms 'sprint_symbol': ffffffff810fdce0 t sprint_symbol
+--- LTO/CFI/BOLT markers ---
+cfi_jt symbols: 0
+ffffffff82158e80 D __start___jump_table
+================ ReSuSFS kernel recon (v26.11.38) ================
+timestamp: 2026-11-30 22:08:03
+boot_id: e3da3540f8be4404a80b2900a590ea76
+
+--- /proc/version (compiler + build string) ---
+Linux version 5.15.178+ (nobody@android-build) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026
+--- uname -a ---
+Linux (none) 5.15.178+ #1 SMP PREEMPT Mon Nov 9 14:34:21 CST 2026 x86_64 Toybox
+--- /proc/sys/kernel/osrelease (exact KMI string) ---
+5.15.178+
+--- /proc/sys/kernel/tainted ---
+4096
+--- getenforce ---
+Permissive
+--- /proc/cmdline ---
+root=/dev/ram0 init=/init mitigations=off stack_depot_disable=on cgroup_disable=pressure androidboot.selinux=permissive enforcing=0 printk.devkmsg=on androidboot.hardware=qcom nosmap nosmep quiet console=tty0 console=ttyS0 androidboot.console=tty0 ignore_loglevel cpuidle.off=1 oprofile.timer=1 oprofile.cpu_type=timer irqaffinity=0
+
+--- key sysctls ---
+kernel/kptr_restrict = 2
+kernel/dmesg_restrict = 0
+kernel/perf_event_paranoid = 2
+--- ksud availability ---
+ksud on PATH: /data/adb/ksu/bin/ksud
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+/data/adb/ksu/bin/ksud exists
+KernelSU userspace cli
+
+Usage: ksud <COMMAND>
+
+Commands:
+  module          Manage KernelSU modules
+  post-fs-data    Trigger `post-fs-data` event
+  services        Trigger `service` event
+  boot-completed  Trigger `boot-complete` event
+  late-load       Load kernelsu.ko and execute late-load stage scripts
+  soft-reboot     Emulate system reboot
+  insmod          Load a kernel module with kallsyms access
+  install         Install KernelSU userspace component to system
+  unload          Unload KernelSU kernel module (LKM Only)
+  uninstall       Uninstall KernelSU modules and itself(LKM Only)
+  sepolicy        SELinux policy Patch tool
+  profile         Manage App Profiles
+  feature         Manage kernel features
+  boot-patch      Patch boot or init_boot images to apply KernelSU
+  boot-restore    Restore boot or init_boot images patched by KernelSU
+--- KernelSU variant hints ---
+/data/adb/ksu/bin/ksud: lrwxrwxrwx 1 root root 14 2026-11-20 23:14 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+/data/adb/ksud: -rwxr-xr-x 1 root root 5028720 2026-11-30 20:20 /data/adb/ksud
 --- BTF (struct layout ground truth, if present) ---
 --- IKCONFIG (/proc/config.gz -> kernel_config.txt) ---
 /proc/config.gz absent (CONFIG_IKCONFIG_PROC off) - kallsyms + version string are the layout hints
